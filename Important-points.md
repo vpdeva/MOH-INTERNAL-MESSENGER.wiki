@@ -7,3 +7,5 @@
 *  Webservices are written with Node.js & also Socket.io is implemented for sending one –to one message.
 * UI/UX are SAAS based and coded with IONIC Framework.
 * HTTP Calls are implemented using Native Plugin’s .
+
+The app uses SASS, which is CSS with super powers. Each component has its own sass files and partials well structured with independent variables to get maximum modularity, flexibility and customizability.
