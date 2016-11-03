@@ -16,30 +16,33 @@ Update the package list:
       sudo apt-get update
 
 Install Node.js: 
-     sudo apt-get install nodejs
+      sudo apt-get install nodejs
 
 Installing Sails.js: 
-     sudo npm install sails –g
+      sudo npm install sails –g
 
 Upload sails folder at /var/www/%your project name%
 Upload socket folder at /var/www/%socketfoldername%
 
-To install socket.io follow below steps
-Set up Express.io npm install -g express 
+**To install socket.io follow below steps**
+
+Set up Express.io 
+      npm install -g express 
+
 This will install the Express command line tool, which will aid in creating a basic web application. Once you have Express installed, follow these steps to create an empty Express project:
 
-mkdir socketio-test
+      mkdir socketio-test
 
-cd socketio-test
+      cd socketio-test
 
-express
+      express
 
-npm install
+      npm install
 
 These commands will create an empty Express project in the directory we just created socketio-test. We then run npm install to get all the dependencies that are needed to run the app. To test the empty application, run node app then navigate your browser to http://yourDropletIp-or-domainName:3000. You should get a simple welcome message saying: "Welcome to Express".
 
 To install Socket server and Sailjs thread running in background we use PM2 server by typing below command
- 		sudo npm install pm2 -g
+      sudo npm install pm2 -g
 Then start both the procress using pm2 
 
 Type cd “/var/www/%your project name% “ 
@@ -48,7 +51,7 @@ Type pm2 app.js
 Again type “at /var/www/%socketfoldername%”
 Type pm2 app.js
 A very easy mongo Database installation : 
-type sudo nano “mongo_install.bash“
+      type sudo nano “mongo_install.bash“
 
 Copy paste below lines 
 
