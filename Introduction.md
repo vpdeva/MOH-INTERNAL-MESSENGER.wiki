@@ -1,6 +1,6 @@
 Welcome to the MOH-INTERNAL-CHAT wiki!
 
-This MOH chat engine code is developed here with robust server side technology socket.io ,Nodejs and MongoDB as database and with same architure as followed by Whats app . 
+This MOH chat engine code is developed here with IONIC as client side technology and robust server side technology socket.io ,Nodejs and MongoDB as database and with same architure as followed by Whats app . 
 
 The code is tested on iOS & Andriod platform. (This supports window’s as well but we have not tested on any window’s device yet.) 
 
